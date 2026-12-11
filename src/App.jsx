@@ -3,6 +3,8 @@ import './App.css'
 import './components/Welcome1.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+import Welcome6 from './components/Welcome6.jsx'
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -29,6 +31,10 @@ function App() {
 
 <section >
   <Login />
+</section>
+
+<section >
+   <Welcome6 />
 </section>
 
     </div>
