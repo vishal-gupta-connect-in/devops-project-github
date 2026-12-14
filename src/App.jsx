@@ -5,6 +5,8 @@ import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
 import AboutUs from "./components/AboutUs.jsx"
+import Welcome3 from "./components/Welcome3.jsx"
+import Welcome2 from './components/Welcome2.jsx'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -27,6 +29,7 @@ function App() {
       </section>
 <section id="center">
   <Welcome1 />
+  <Welcome2/>
 </section>
 
 <section >
@@ -34,6 +37,10 @@ function App() {
 </section>
 <section >
   <AboutUs />
+</section>
+
+<section>
+  <Welcome3 />
 </section>
 
     </div>
