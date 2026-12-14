@@ -4,6 +4,8 @@ import './components/Welcome1.jsx'
 import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+import Welcome6 from './components/Welcome6.jsx'
+
 import ImportantTask from './components/ImportantTask.jsx'
 import RegistrationPage from './components/RegistrationPage.jsx'
 
@@ -53,6 +55,10 @@ function App() {
 <section >
   <RegistrationPage />
   <ImportantTask />
+</section>
+
+<section >
+   <Welcome6 />
 </section>
 
     </div>
