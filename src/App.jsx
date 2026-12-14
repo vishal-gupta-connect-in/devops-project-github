@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import './App.css'
 import './components/Welcome1.jsx'
+import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
 function App() {
@@ -32,6 +34,9 @@ function App() {
 
 <section >
   <Login />
+</section>
+<section >
+  <AboutUs />
 </section>
 
 <section>
