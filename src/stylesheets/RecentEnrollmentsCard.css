@@ -1,0 +1,105 @@
+.recent-enrollments-card {
+  width: 100%;
+  min-width: 0;
+  padding: 18px 16px 12px;
+  color: #172033;
+  background: #fff;
+  border: 1px solid #eef1f7;
+  border-radius: 3.5px;
+  box-shadow: 0 4px 16px rgba(31, 48, 80, 0.06);
+  font-family: Arial, sans-serif;
+}
+
+.recent-enrollments-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.recent-enrollments-header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.recent-enrollments-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #2672f5;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.recent-enrollments-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.recent-enrollments-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.recent-enrollments-table th {
+  padding: 8px 10px;
+  color: #334155;
+  background: #f5f7fb;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.recent-enrollments-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #edf1f7;
+  color: #334155;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.recent-enrollments-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.recent-enrollment-student {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #334155;
+}
+
+.recent-enrollment-avatar {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 25px;
+  flex: 0 0 20px;
+  color: #fff;
+  background: #4b83f5;
+  border-radius: 50%;
+  font-size: 11px;
+}
+
+.recent-enrollment-status {
+  display: inline-block;
+  padding: 4px 10px;
+  color: #16a36a;
+  background: #e3f8ef;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .recent-enrollments-card {
+    padding: 16px 12px 10px;
+  }
+
+  .recent-enrollments-table {
+    min-width: 560px;
+  }
+}

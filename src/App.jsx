@@ -13,6 +13,7 @@ import Header from './components/Header';
 import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
+import AdminPage from './Pages/AdminPage/AdminPage.jsx'
 function App() {
   const [count, setCount] = useState(0)
   const [isDark, setIsDark] = useState(true);
@@ -44,6 +45,7 @@ function App() {
 <section >
   <Login />
 </section>
+    <AdminPage/>
 <section >
   <AboutUs />
 </section>

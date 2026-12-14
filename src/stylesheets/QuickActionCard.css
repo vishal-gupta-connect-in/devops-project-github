@@ -1,0 +1,141 @@
+.quick-action-card {
+  width: 100%;
+  min-width: 0;
+  padding: 18px 16px 14px;
+  color: #172033;
+  background: #fff;
+  border: 1px solid #eef1f7;
+  border-radius: 3.5px;
+  box-shadow: 0 4px 16px rgba(31, 48, 80, 0.06);
+  font-family: Arial, sans-serif;
+}
+
+.quick-action-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+}
+
+.quick-action-header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.quick-action-bolt {
+  width: 21px;
+  height: 21px;
+  fill: #6b8ff5;
+}
+
+.quick-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.quick-action-button {
+  display: flex;
+  min-width: 0;
+  min-height: 76px;
+  padding: 8px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: #172033;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.quick-action-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(31, 48, 80, 0.1);
+}
+
+.quick-action-button:focus-visible {
+  outline: 2px solid #3478f6;
+  outline-offset: 2px;
+}
+
+.quick-action-icon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.quick-action-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.quick-action-blue {
+  background: #edf5ff;
+  border-color: #dceaff;
+}
+
+.quick-action-blue .quick-action-icon {
+  color: #3478f6;
+  background: #dceaff;
+}
+
+.quick-action-blue .quick-action-icon svg circle {
+  fill: #3478f6;
+  stroke: #3478f6;
+}
+
+.quick-action-blue .quick-action-icon svg path {
+  fill: #fff;
+  stroke: #fff;
+}
+
+.quick-action-purple {
+  background: #f7efff;
+  border-color: #eedfff;
+}
+
+.quick-action-purple .quick-action-icon {
+  color: #8b5cf6;
+  background: #eedfff;
+}
+
+.quick-action-green {
+  background: #eafaf2;
+  border-color: #d6f4e4;
+}
+
+.quick-action-green .quick-action-icon {
+  color: #20b26b;
+  background: #d6f4e4;
+}
+
+.quick-action-orange {
+  color: #9a5b18;
+  background: #fff4e5;
+  border-color: #ffebce;
+}
+
+.quick-action-orange .quick-action-icon {
+  color: #f2a51a;
+  background: #ffebce;
+}
+
+@media (max-width: 360px) {
+  .quick-action-grid {
+    grid-template-columns: 1fr;
+  }
+}
