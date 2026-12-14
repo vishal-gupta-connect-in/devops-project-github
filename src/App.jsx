@@ -1,16 +1,24 @@
 import { useState } from 'react'
 import './App.css'
 import './components/Welcome1.jsx'
+import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
 import ImportantTask from './components/ImportantTask.jsx'
 import RegistrationPage from './components/RegistrationPage.jsx'
 
+import Header from './components/Header';
+import AboutUs from "./components/AboutUs.jsx"
+import Welcome3 from "./components/Welcome3.jsx"
+import Welcome2 from './components/Welcome2.jsx'
 function App() {
   const [count, setCount] = useState(0)
+  const [isDark, setIsDark] = useState(true);
 
   return (
     <div>
+      <Header isDark={isDark} setIsDark={setIsDark} />
+
       <section id="center">
         <div>
           <h1>Welcome to Devops Lab</h1>
@@ -28,10 +36,18 @@ function App() {
       </section>
 <section id="center">
   <Welcome1 />
+  <Welcome2/>
 </section>
 
 <section >
   <Login />
+</section>
+<section >
+  <AboutUs />
+</section>
+
+<section>
+  <Welcome3 />
 </section>
 
 <section >
