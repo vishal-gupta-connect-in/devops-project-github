@@ -4,14 +4,18 @@ import './components/Welcome1.jsx'
 import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+import Header from './components/Header';
 import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
 function App() {
   const [count, setCount] = useState(0)
+  const [isDark, setIsDark] = useState(true);
 
   return (
     <div>
+      <Header isDark={isDark} setIsDark={setIsDark} />
+
       <section id="center">
         <div>
           <h1>Welcome to Devops Lab</h1>
