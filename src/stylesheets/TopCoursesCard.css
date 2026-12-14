@@ -1,0 +1,164 @@
+.top-courses-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  padding: 18px 18px 14px;
+  color: #172033;
+  background: #fff;
+  border: 1px solid #eef1f7;
+  border-radius: 3.5px;
+  box-shadow: 0 4px 16px rgba(31, 48, 80, 0.06);
+  font-family: Arial, sans-serif;
+}
+
+.top-courses-header,
+.top-courses-heading {
+  display: flex;
+  align-items: center;
+}
+
+.top-courses-header {
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.top-courses-heading {
+  gap: 10px;
+}
+
+.top-courses-heading h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.top-courses-crown {
+  width: 22px;
+  height: 22px;
+  fill: #f5b82e;
+}
+
+.top-courses-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #2672f5;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.top-courses-view-all svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.top-courses-list {
+  display: grid;
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+  flex: 1;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.top-course {
+  display: grid;
+  grid-template-columns: 28px 36px 10px minmax(0, 1fr);
+  align-items: center;
+  gap: 9px;
+  min-height: 0;
+}
+
+.top-course-rank {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  color: #334155;
+  background: #f1f5fb;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.top-course:first-child .top-course-rank {
+  color: #2768e9;
+  background: #e8f0ff;
+}
+
+.top-course-logo {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  background: #f3f6fc;
+  border-radius: 50%;
+}
+
+.top-course-logo img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.top-course-chevron {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: #8da0bd;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.top-course-details {
+  min-width: 0;
+}
+
+.top-course-details h3 {
+  overflow: hidden;
+  margin: 0 0 2px;
+  color: #172033;
+  font-size: 16px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.top-course-details p {
+  margin: 0;
+  color: #8496b4;
+  font-size: 12px;
+}
+
+@media (max-width: 420px) {
+  .top-courses-card {
+    padding: 10px 10px 10px;
+
+  }
+
+  .top-course {
+    grid-template-columns: 26px 36px 8px minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .top-course-logo {
+    width: 34px;
+  }
+
+  .top-course-details h3 {
+    font-size: 12px;
+  }
+}

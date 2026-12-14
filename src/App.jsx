@@ -4,6 +4,7 @@ import './components/Welcome1.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
 import Welcome2 from './components/Welcome2.jsx'
+import AdminPage from './Pages/AdminPage/AdminPage.jsx'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -32,7 +33,7 @@ function App() {
 <section >
   <Login />
 </section>
-
+    <AdminPage/>
     </div>
   )
 }
