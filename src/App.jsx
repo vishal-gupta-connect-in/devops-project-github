@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import './App.css'
 import './components/Welcome1.jsx'
+import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+import AboutUs from "./components/AboutUs.jsx"
 function App() {
   const [count, setCount] = useState(0)
 
@@ -29,6 +31,9 @@ function App() {
 
 <section >
   <Login />
+</section>
+<section >
+  <AboutUs />
 </section>
 
     </div>
