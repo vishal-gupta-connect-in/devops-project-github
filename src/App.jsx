@@ -4,6 +4,9 @@ import './components/Welcome1.jsx'
 import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+ feature/vikramj/welcome14.jsx
+import Welcome14 from "./components/welcome14.jsx";
+
 import Welcome6 from './components/Welcome6.jsx'
 
 import ImportantTask from './components/ImportantTask.jsx'
@@ -68,6 +71,11 @@ function App() {
    <Welcome6 />
 </section>
 
+{/* Welcome14 DevOps Banner */}
+      <section>
+        <Welcome14 />
+      </section>
+      
 <section>
    <Welcome4 />
   <Welcome8 />
