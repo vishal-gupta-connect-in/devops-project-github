@@ -16,7 +16,10 @@ import Header from './components/Header';
 import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
+import Welcome4 from './components/welcome4.jsx'
 import AdminPage from './Pages/AdminPage/AdminPage.jsx'
+// Siddharth
+import Welcome8 from './components/Welcome8.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -25,6 +28,7 @@ function App() {
   return (
     <div>
       <Header isDark={isDark} setIsDark={setIsDark} />
+
 
       <section id="center">
         <div>
@@ -72,6 +76,11 @@ function App() {
         <Welcome14 />
       </section>
       
+<section>
+   <Welcome4 />
+  <Welcome8 />
+</section>
+
     </div>
   )
 }
