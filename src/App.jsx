@@ -1,14 +1,31 @@
 import { useState } from 'react'
 import './App.css'
 import './components/Welcome1.jsx'
+import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+ feature/vikramj/welcome14.jsx
 import Welcome14 from "./components/welcome14.jsx";
+
+import Welcome6 from './components/Welcome6.jsx'
+
+import ImportantTask from './components/ImportantTask.jsx'
+import RegistrationPage from './components/RegistrationPage.jsx'
+
+import Header from './components/Header';
+import AboutUs from "./components/AboutUs.jsx"
+import Welcome3 from "./components/Welcome3.jsx"
+import Welcome2 from './components/Welcome2.jsx'
+import AdminPage from './Pages/AdminPage/AdminPage.jsx'
+
 function App() {
   const [count, setCount] = useState(0)
+  const [isDark, setIsDark] = useState(true);
 
   return (
     <div>
+      <Header isDark={isDark} setIsDark={setIsDark} />
+
       <section id="center">
         <div>
           <h1>Welcome to Devops Lab</h1>
@@ -26,10 +43,28 @@ function App() {
       </section>
 <section id="center">
   <Welcome1 />
+  <Welcome2/>
 </section>
 
 <section >
   <Login />
+</section>
+    <AdminPage/>
+<section >
+  <AboutUs />
+</section>
+
+<section>
+  <Welcome3 />
+</section>
+
+<section >
+  <RegistrationPage />
+  <ImportantTask />
+</section>
+
+<section >
+   <Welcome6 />
 </section>
 
 {/* Welcome14 DevOps Banner */}
