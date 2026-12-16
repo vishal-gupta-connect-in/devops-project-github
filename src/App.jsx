@@ -14,6 +14,8 @@ import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
 import AdminPage from './Pages/AdminPage/AdminPage.jsx'
+import Welcome13 from './Pages/Welcome13/Welcome13.jsx'
+
 function App() {
   const [count, setCount] = useState(0)
   const [isDark, setIsDark] = useState(true);
@@ -61,6 +63,11 @@ function App() {
 
 <section >
    <Welcome6 />
+</section>
+
+
+<section>
+  <Welcome13 />
 </section>
 
     </div>
