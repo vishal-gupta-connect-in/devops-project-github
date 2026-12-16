@@ -21,6 +21,7 @@ import AdminPage from './Pages/AdminPage/AdminPage.jsx'
 import Welcome13 from './Pages/Welcome13/Welcome13.jsx'
 // Siddharth
 import Welcome8 from './components/Welcome8.jsx'
+import Welcome9 from './components/Welcome9.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -70,6 +71,10 @@ function App() {
 
 <section >
    <Welcome6 />
+</section>
+
+<section >
+   <Welcome9 />
 </section>
 
 
