@@ -18,6 +18,7 @@ import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
 import Welcome4 from './components/welcome4.jsx'
 import AdminPage from './Pages/AdminPage/AdminPage.jsx'
+import Welcome13 from './Pages/Welcome13/Welcome13.jsx'
 // Siddharth
 import Welcome8 from './components/Welcome8.jsx'
 
@@ -71,6 +72,9 @@ function App() {
    <Welcome6 />
 </section>
 
+
+<section>
+  <Welcome13 />
 {/* Welcome14 DevOps Banner */}
       <section>
         <Welcome14 />
