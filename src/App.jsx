@@ -4,6 +4,9 @@ import './components/Welcome1.jsx'
 import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
+ feature/vikramj/welcome14.jsx
+import Welcome14 from "./components/welcome14.jsx";
+
 import Welcome6 from './components/Welcome6.jsx'
 
 import ImportantTask from './components/ImportantTask.jsx'
@@ -13,7 +16,11 @@ import Header from './components/Header';
 import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
 import Welcome2 from './components/Welcome2.jsx'
+import Welcome4 from './components/welcome4.jsx'
 import AdminPage from './Pages/AdminPage/AdminPage.jsx'
+// Siddharth
+import Welcome8 from './components/Welcome8.jsx'
+
 function App() {
   const [count, setCount] = useState(0)
   const [isDark, setIsDark] = useState(true);
@@ -21,6 +28,7 @@ function App() {
   return (
     <div>
       <Header isDark={isDark} setIsDark={setIsDark} />
+
 
       <section id="center">
         <div>
@@ -61,6 +69,16 @@ function App() {
 
 <section >
    <Welcome6 />
+</section>
+
+{/* Welcome14 DevOps Banner */}
+      <section>
+        <Welcome14 />
+      </section>
+      
+<section>
+   <Welcome4 />
+  <Welcome8 />
 </section>
 
     </div>
