@@ -4,14 +4,11 @@ import './components/Welcome1.jsx'
 import './components/AboutUs.jsx'
 import Welcome1 from './components/Welcome1.jsx'
 import Login from "./components/Login.jsx"
-
+import Footer from "./components/Footer1.jsx"
 import Welcome14 from "./components/Welcome14.jsx";
-
 import Welcome6 from './components/Welcome6.jsx'
-
 import ImportantTask from './components/ImportantTask.jsx'
 import RegistrationPage from './components/RegistrationPage.jsx'
-
 import Header from './components/Header';
 import AboutUs from "./components/AboutUs.jsx"
 import Welcome3 from "./components/Welcome3.jsx"
@@ -21,15 +18,12 @@ import AdminPage from './Pages/AdminPage/AdminPage.jsx'
 import Welcome13 from './Pages/Welcome13/Welcome13.jsx'
 // Siddharth
 import Welcome8 from './components/Welcome8.jsx'
-
 function App() {
   const [count, setCount] = useState(0)
   const [isDark, setIsDark] = useState(true);
-
   return (
     <div>
       <Header isDark={isDark} setIsDark={setIsDark} />
-
 
       <section id="center">
         <div>
@@ -80,12 +74,13 @@ function App() {
       <section>
         <Welcome14 />
       </section>
-      
 <section>
    <Welcome4 />
   <Welcome8 />
 </section>
-
+  <section>
+        <Footer/>
+      </section>
     </div>
   )
 }
