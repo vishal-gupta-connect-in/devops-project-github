@@ -22,6 +22,7 @@ import Welcome13 from './Pages/Welcome13/Welcome13.jsx'
 // Siddharth
 import Welcome8 from './components/Welcome8.jsx'
 import Welcome9 from './components/Welcome9.jsx'
+import Welcome21 from './components/Welcome21.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -91,7 +92,11 @@ function App() {
   <Welcome8 />
 </section>
 
-    <Welcomepage13 />
+    <Welcome13 />
+
+    <section> 
+      <Welcome21/>
+    </section>
     </div>
   );
 }
