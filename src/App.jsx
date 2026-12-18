@@ -31,8 +31,9 @@ function App() {
   <Login />
 </section>
 
+    <Welcomepage13 />
     </div>
-  )
+  );
 }
 
 export default App
