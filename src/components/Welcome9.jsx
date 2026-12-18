@@ -1,33 +1,5 @@
-import { useState } from 'react'
-import './App.css'
-import './components/Welcome1.jsx'
-import './components/AboutUs.jsx'
-import Welcome1 from './components/Welcome1.jsx'
-import Login from "./components/Login.jsx"
-
-import Welcome14 from "./components/Welcome14.jsx";
-
-import Welcome6 from './components/Welcome6.jsx'
-
-import ImportantTask from './components/ImportantTask.jsx'
-import RegistrationPage from './components/RegistrationPage.jsx'
-
-import Header from './components/Header';
-import AboutUs from "./components/AboutUs.jsx"
-import Welcome3 from "./components/Welcome3.jsx"
-import Welcome2 from './components/Welcome2.jsx'
-import Welcome4 from './components/welcome4.jsx'
-import AdminPage from './Pages/AdminPage/AdminPage.jsx'
-import Welcome13 from './Pages/Welcome13/Welcome13.jsx'
-// Siddharth
-import Welcome8 from './components/Welcome8.jsx'
-import Welcome9 from './components/Welcome9.jsx'
+import "../stylesheets/Welcome9.css"
 function Welcome9 () {
-  
-import React from "react";
-import "./App.css";
-
-function App() {
   const features = [
     {
       icon: "📁",
@@ -143,4 +115,4 @@ function App() {
   );
 }
 
-export default App;
+export default Welcome9;
