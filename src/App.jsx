@@ -91,8 +91,9 @@ function App() {
   <Welcome8 />
 </section>
 
+    <Welcomepage13 />
     </div>
-  )
+  );
 }
 
 export default App
