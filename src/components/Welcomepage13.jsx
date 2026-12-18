@@ -1,6 +1,5 @@
 import { useState } from 'react'
-import "./Welcomepage13.css";
-import serverBg from "./assets/devops.png";
+import "../stylesheets/Welcomepage13.css"
 
 function Welcomepage13() {
   return (
